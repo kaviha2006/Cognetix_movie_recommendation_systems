@@ -71,3 +71,7 @@ movie_recommendation_system/
 *   **Graph Neural Networks (GNN)** for better user-item interaction modeling.
 *   **Real-time Online Learning** for immediate feedback integration.
 *   **Dockerization** for easier deployment.
+
+## Author
+- Name: Kaviha R M
+- Mail-id: kaviharavichandran2006@gmail.com
